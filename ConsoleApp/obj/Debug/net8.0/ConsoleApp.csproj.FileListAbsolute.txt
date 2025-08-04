@@ -1,0 +1,15 @@
+/workspaces/justinehahah/ConsoleApp/bin/Debug/net8.0/ConsoleApp
+/workspaces/justinehahah/ConsoleApp/bin/Debug/net8.0/ConsoleApp.deps.json
+/workspaces/justinehahah/ConsoleApp/bin/Debug/net8.0/ConsoleApp.runtimeconfig.json
+/workspaces/justinehahah/ConsoleApp/bin/Debug/net8.0/ConsoleApp.dll
+/workspaces/justinehahah/ConsoleApp/bin/Debug/net8.0/ConsoleApp.pdb
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.AssemblyInfoInputs.cache
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.AssemblyInfo.cs
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.csproj.CoreCompileInputs.cache
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.sourcelink.json
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.dll
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/refint/ConsoleApp.dll
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.pdb
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ConsoleApp.genruntimeconfig.cache
+/workspaces/justinehahah/ConsoleApp/obj/Debug/net8.0/ref/ConsoleApp.dll
